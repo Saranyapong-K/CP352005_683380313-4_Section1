@@ -7,10 +7,10 @@
 
 ### ‧₊˚ Student Information ‧₊˚
 
-* **Name:** นายศรัณยพงศ์ แก้วเรือน *(ศรัณ)*
-* **Student ID:** `683380313-4`
-* **Section:** `Section ๅ`
-* **University Email:** `saranyapong.k@kkumail.com`
+ **Name:** นายศรัณยพงศ์ แก้วเรือน *(ศรัณ)*
+ **Student ID:** `683380313-4`
+ **Section:** `Section 1`
+ **University Email:** `saranyapong.k@kkumail.com`
 
   ✧──────────────˚₊‧꒰১ 𓂋 ໒꒱ ‧₊˚──────────────✧
 </div>
