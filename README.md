@@ -4,7 +4,6 @@
 
 <div align="center">
   ✧──────────────˚₊‧꒰১ 𓂋 ໒꒱ ‧₊˚──────────────✧
-</div>
 
 ### ‧₊˚ Student Information ‧₊˚
 
@@ -13,5 +12,5 @@
 * **Section:** `Section ๅ`
 * **University Email:** `saranyapong.k@kkumail.com`
 
-<div align="center">
   ✧──────────────˚₊‧꒰১ 𓂋 ໒꒱ ‧₊˚──────────────✧
+</div>
